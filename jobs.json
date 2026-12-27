@@ -1,82 +1,27 @@
 {
-"updated": "2026-12-26T08:55:18Z",
+"updated": "2026-12-27T09:14:46Z",
 "rows": [
 [
 "Data Analyst",
-"Techwave Technologies",
-"India",
-87,
-"Easy Apply",
-"₹45,000.00/yr - ₹60,000.00/yr",
-"L",
-"data-analyst-at-techwave-technologies-4504275334",
-"Dec 26"
-],
-[
-"Data Analyst",
-"JaieyKaar World Inc",
-"India",
+"Pepup HR",
+"Pune City",
 86,
 "Easy Apply",
 "",
 "L",
-"data-analyst-at-jaieykaar-world-inc-4505244307",
-"Dec 26"
+"data-analyst-at-pepup-hr-4504700539",
+"Dec 27"
 ],
 [
-"Product Data Analyst",
-"Arré",
+"Software Test Engineer",
+"India's Future Investors - Money Entertainment Reality Show",
 "India",
 86,
 "Easy Apply",
 "",
 "L",
-"product-data-analyst-at-arr%C3%A9-4504254940",
-"Dec 26"
-],
-[
-"Manual Tester",
-"turtil",
-"Hyderabad",
-86,
-"Easy Apply",
-"",
-"L",
-"manual-tester-at-turtil-4504288502",
-"Dec 26"
-],
-[
-"Quality Assurance Engineer",
-"ZoltMoney",
-"Kolkata",
-86,
-"Easy Apply",
-"",
-"L",
-"quality-assurance-engineer-at-zoltmoney-4504255921",
-"Dec 26"
-],
-[
-"Software QA Tester",
-"Quenoxa Global Technologies",
-"Greater Coimbatore Area",
-86,
-"Easy Apply",
-"",
-"L",
-"software-qa-tester-at-quenoxa-global-technologies-4504700211",
-"Dec 26"
-],
-[
-"Junior Software Tester",
-"SBFC Finance",
-"Mumbai",
-85,
-"Naukri Apply",
-"₹2–2.25 LPA",
-"N",
-"junior-software-tester-sbfc-finance-mumbai-0-to-0-years-251226008312",
-"Dec 25"
+"software-test-engineer-at-india-s-future-investors-money-entertainment-reality-show-4505500732",
+"Dec 27"
 ],
 [
 "Data Science | Data Analyst | Fresher MNC Jobs - INR 60K",
@@ -90,28 +35,6 @@
 "Dec 24"
 ],
 [
-"Business Analyst (4 to 6 Years) - Merchant",
-"PhonePe",
-"Bengaluru",
-84,
-"Easy Apply",
-"",
-"L",
-"business-analyst-4-to-6-years-merchant-at-phonepe-4495788971",
-"Dec 26"
-],
-[
-"Business Analyst With 1-2 Years Experience",
-"Waytowebs",
-"Hyderabad",
-84,
-"Easy Apply",
-"",
-"L",
-"business-analyst-with-1-2-years-experience-at-waytowebs-4505275577",
-"Dec 26"
-],
-[
 "Power BI Analyst",
 "JobSPhere",
 "India",
@@ -119,8 +42,30 @@
 "External",
 "",
 "L",
-"power-bi-analyst-at-jobsphere-4505266858",
-"Dec 26"
+"power-bi-analyst-at-jobsphere-4505524045",
+"Dec 27"
+],
+[
+"Associate Specialist, Data Analytics | Advanced Microsoft Excel (incl. VBA), Microsoft Access and SQL skills, Power BI, Power Apps / Power Automate",
+"Northern Trust",
+"Bengaluru",
+84,
+"External",
+"",
+"L",
+"associate-specialist-data-analytics-advanced-microsoft-excel-incl-vba-microsoft-access-and-sql-skills-power-bi-power-apps-power-automate-at-northern-trust-4504715153",
+"Dec 27"
+],
+[
+"Associate, CoE Analytics",
+"Vena Group",
+"Greater Bengaluru Area",
+84,
+"External",
+"",
+"L",
+"associate-coe-analytics-at-vena-group-4418727837",
+"Dec 27"
 ],
 [
 "Data Analyst",
@@ -130,41 +75,19 @@
 "External",
 "",
 "L",
-"data-analyst-at-jobsphere-4505277389",
-"Dec 26"
+"data-analyst-at-jobsphere-4505524044",
+"Dec 27"
 ],
 [
-"Software Quality Assurance Engineer",
-"Reveation Labs",
-"India",
-84,
-"External",
-"",
-"L",
-"software-quality-assurance-engineer-at-reveation-labs-4504261678",
-"Dec 26"
-],
-[
-"QA Engineer",
-"InfoVision Inc.",
+"Associate - RADaR – Data & Analytics, R&C",
+"TIAA",
 "Pune Division",
 84,
 "External",
 "",
 "L",
-"qa-engineer-at-infovision-inc-4335121223",
-"Dec 26"
-],
-[
-"Junior Mis Executive",
-"Nageen Printpack Pvt Ltd.",
-"Meerut",
-84,
-"Naukri Apply",
-"",
-"N",
-"junior-mis-executive-nageen-printpack-pvt-ltd-meerut-0-to-2-years-251226008272",
-"Dec 25"
+"associate-radar-%E2%80%93-data-analytics-r-c-at-tiaa-4481902260",
+"Dec 27"
 ],
 [
 "Data Analyst",
@@ -251,63 +174,41 @@
 "Easy Apply",
 "",
 "L",
-"manual-qa-engineer-revenue-cycle-management-healthcare-at-talentgigs-4505284374",
-"Dec 26"
+"manual-qa-engineer-revenue-cycle-management-healthcare-at-talentgigs-4505514392",
+"Dec 27"
 ],
 [
-"Mainframe Testing",
-"VySystems",
-"India",
+"Structural Engineer",
+"Troynoy A Pvt Ltd",
+"Roorkee",
 82,
 "Easy Apply",
 "",
 "L",
-"mainframe-testing-at-vysystems-4506600000",
+"structural-engineer-at-troynoy-a-pvt-ltd-4505286708",
 "Dec 26"
 ],
 [
-"Site Civil Engineer",
-"Heaven Group",
-"Ahmedabad",
-82,
-"Easy Apply",
-"",
-"L",
-"site-civil-engineer-at-heaven-group-4504284779",
-"Dec 26"
-],
-[
-"Civil Structural Design Engineer",
-"PSA Renewables Powered by Purshotam Profiles Pvt Ltd",
-"Delhi",
-82,
-"Easy Apply",
-"",
-"L",
-"civil-structural-design-engineer-at-psa-renewables-powered-by-purshotam-profiles-pvt-ltd-4505288194",
-"Dec 26"
-],
-[
-"Site Engineer",
-"Unitd Living Space",
-"Coimbatore",
-82,
-"Easy Apply",
-"",
-"L",
-"site-engineer-at-unitd-living-space-4505272086",
-"Dec 26"
-],
-[
-"Associate IS Business Analyst",
-"Amgen",
-"Hyderabad",
+"Business Analyst in Noida",
+"Arihant Publications India Limited",
+"Noida",
 82,
 "External",
 "",
 "L",
-"associate-is-business-analyst-at-amgen-4480573011",
-"Dec 26"
+"business-analyst-in-noida-at-arihant-publications-india-limited-4506611774",
+"Dec 27"
+],
+[
+"Associate - Business Analyst",
+"EXL",
+"Noida",
+82,
+"External",
+"",
+"L",
+"associate-business-analyst-at-exl-4446579538",
+"Dec 27"
 ],
 [
 "Business Analyst",
@@ -317,8 +218,8 @@
 "External",
 "",
 "L",
-"business-analyst-at-talent-to-opportunity-4506396415",
-"Dec 26"
+"business-analyst-at-talent-to-opportunity-4506646089",
+"Dec 27"
 ],
 [
 "Business Analyst",
@@ -328,8 +229,8 @@
 "External",
 "",
 "L",
-"business-analyst-at-jobsphere-4505277747",
-"Dec 26"
+"business-analyst-at-jobsphere-4505503921",
+"Dec 27"
 ],
 [
 "Business Analyst",
@@ -389,13 +290,13 @@
 [
 "Data Analyst",
 "Anand Enterprises",
-"Pune",
+"Hyderabad",
 81,
 "Naukri Apply",
-"₹3.5–7.5 LPA",
+"₹3.25–8.25 LPA",
 "N",
-"data-analyst-anand-enterprises-pune-0-to-2-years-251226000329",
-"Dec 25"
+"data-analyst-anand-enterprises-hyderabad-pune-bengaluru-0-to-2-years-261226006047",
+"Dec 26"
 ],
 [
 "Junior Civil Engineer",
@@ -409,6 +310,28 @@
 "Dec 26"
 ],
 [
+"Data Analyst-I",
+"Etraveli Group",
+"Mumbai",
+80,
+"External",
+"",
+"L",
+"data-analyst-i-at-etraveli-group-4474384855",
+"Dec 27"
+],
+[
+"Data Analyst Fintech",
+"EXL",
+"Bengaluru",
+80,
+"External",
+"",
+"L",
+"data-analyst-fintech-at-exl-4446574626",
+"Dec 27"
+],
+[
 "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
 "Husky Technologies",
 "Chennai",
@@ -416,239 +339,228 @@
 "External",
 "",
 "L",
-"data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4505282195",
-"Dec 26"
-],
-[
-"Data Analyst - Cx",
-"IDFC FIRST Bank",
-"Mumbai",
-80,
-"External",
-"",
-"L",
-"data-analyst-cx-at-idfc-first-bank-4463859573",
-"Dec 26"
-],
-[
-"Sustainability Data Analyst",
-"Revantage, A Blackstone Portfolio Company",
-"Bengaluru",
-80,
-"External",
-"",
-"L",
-"sustainability-data-analyst-at-revantage-a-blackstone-portfolio-company-4482129854",
-"Dec 26"
+"data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4505520024",
+"Dec 27"
 ],
 [
 "Data Analyst",
-"Guidehouse",
-"Chennai",
-80,
-"External",
-"",
-"L",
-"data-analyst-at-guidehouse-4498525491",
-"Dec 26"
-],
-[
-"MIS Executive",
-"Birla Opus",
+"ABC - Aditya Birla Housing Finance Limited",
 "Maharashtra",
 80,
 "External",
 "",
 "L",
-"mis-executive-at-birla-opus-4490324347",
-"Dec 26"
+"data-analyst-at-abc-aditya-birla-housing-finance-limited-4465382947",
+"Dec 27"
 ],
 [
-"Data Analyst, MMF - Insights & Operational Excellence",
-"Novartis India",
-"Greater Hyderabad Area",
+"People Analytics Specialist",
+"Unisys",
+"Bengaluru East",
 80,
 "External",
 "",
 "L",
-"data-analyst-mmf-insights-operational-excellence-at-novartis-india-4495794626",
-"Dec 26"
+"people-analytics-specialist-at-unisys-4460344573",
+"Dec 27"
 ],
 [
-"Logistics Engineer - Reporting & Analytics",
-"Flexiple",
-"Mumbai",
-80,
-"External",
-"",
-"L",
-"logistics-engineer-reporting-analytics-at-flexiple-4506351978",
-"Dec 26"
-],
-[
-"Analyst, Data Governance & Reporting, Brio India",
-"Revantage, A Blackstone Portfolio Company",
+"Assistant Vice President - Business Analytics",
+"Citi",
 "Bengaluru",
 80,
 "External",
 "",
 "L",
-"analyst-data-governance-reporting-brio-india-at-revantage-a-blackstone-portfolio-company-4489988661",
-"Dec 26"
+"assistant-vice-president-business-analytics-at-citi-4497589301",
+"Dec 27"
 ],
 [
-"Specialist, Analytics and Insights - Enterprise Solutions Business Advisor - Hyderabad",
-"Deloitte",
-"Hyderabad",
+"Data Quality and Analytics Analyst",
+"U.S. Bank",
+"Chennai",
 80,
 "External",
 "",
 "L",
-"specialist-analytics-and-insights-enterprise-solutions-business-advisor-hyderabad-at-deloitte-4486362813",
-"Dec 26"
+"data-quality-and-analytics-analyst-at-u-s-bank-4491102251",
+"Dec 27"
 ],
 [
-"Analyst – Advanced Analytics, GIC SC Analytics",
-"General Mills",
-"Mumbai Metropolitan Region",
+"Analyst Planview Platform Data & Reporting",
+"Magna International",
+"Bengaluru",
 80,
 "External",
 "",
 "L",
-"analyst-%E2%80%93-advanced-analytics-gic-sc-analytics-at-general-mills-4471388331",
-"Dec 26"
-],
-[
-"IT Testing Engineer II",
-"Conduent",
-"Hyderabad",
-80,
-"External",
-"",
-"L",
-"it-testing-engineer-ii-at-conduent-4506366809",
-"Dec 26"
-],
-[
-"2153469-Test Engineer",
-"Endpoint Clinical",
-"Hyderabad",
-80,
-"External",
-"",
-"L",
-"2153469-test-engineer-at-endpoint-clinical-4506365266",
-"Dec 26"
+"analyst-planview-platform-data-reporting-at-magna-international-4490723037",
+"Dec 27"
 ],
 [
 "TEST ENGINEER L3",
 "Wipro",
-"Pune Division",
+"Hyderabad",
 80,
 "External",
 "",
 "L",
-"test-engineer-l3-at-wipro-4506363783",
-"Dec 26"
+"test-engineer-l3-at-wipro-4506618710",
+"Dec 27"
 ],
 [
-"SFDC Test Engineer",
+"Workday Tester",
 "Infosys",
 "Hyderabad",
 80,
 "External",
 "",
 "L",
-"sfdc-test-engineer-at-infosys-4472391151",
-"Dec 26"
+"workday-tester-at-infosys-4505291938",
+"Dec 27"
 ],
 [
-"Manual QA Tester",
-"Flexiple",
-"India",
+"Software QA Analyst",
+"ETS",
+"Delhi",
 80,
 "External",
 "",
 "L",
-"manual-qa-tester-at-flexiple-4506374076",
-"Dec 26"
+"software-qa-analyst-at-ets-4488906160",
+"Dec 27"
 ],
 [
-"QA Engineer 2 - Mobile Apps",
-"Numerator",
-"Vadodara",
-80,
-"External",
-"",
-"L",
-"qa-engineer-2-mobile-apps-at-numerator-4490044627",
-"Dec 26"
-],
-[
-"QA Engineer",
-"Duruper",
+"IT Testing Engineer III",
+"Conduent",
 "Bengaluru",
 80,
 "External",
 "",
 "L",
-"qa-engineer-at-duruper-4504290513",
-"Dec 26"
+"it-testing-engineer-iii-at-conduent-4482448221",
+"Dec 27"
 ],
 [
-"Test Engineer I _Noida",
-"Gaming Laboratories International, LLC",
+"QA Engineer - APAC",
+"Cognition",
+"Bengaluru",
+80,
+"External",
+"",
+"L",
+"qa-engineer-apac-at-cognition-4498263390",
+"Dec 27"
+],
+[
+"QA Engineer",
+"WisdomAI",
+"Bengaluru",
+80,
+"External",
+"",
+"L",
+"qa-engineer-at-wisdomai-4495798807",
+"Dec 27"
+],
+[
+"Functional QA Tester",
+"OneSpan",
 "Noida",
 80,
 "External",
 "",
 "L",
-"test-engineer-i-noida-at-gaming-laboratories-international-llc-4489090994",
-"Dec 26"
+"functional-qa-tester-at-onespan-4438014087",
+"Dec 27"
 ],
 [
-"ETL Tester",
-"Kumaran Systems",
+"AI Quality Data Tester (Manual & Automation)",
+"OutSystems",
+"Bengaluru",
+80,
+"External",
+"",
+"L",
+"ai-quality-data-tester-manual-automation-at-outsystems-4451351131",
+"Dec 27"
+],
+[
+"Data Analysis",
+"EXL",
+"Gurugram",
+80,
+"External",
+"",
+"L",
+"data-analysis-at-exl-4446726466",
+"Dec 27"
+],
+[
+"Data Tester MMH261022-2",
+"Momentum Services",
+"Navi Mumbai",
+80,
+"External",
+"",
+"L",
+"data-tester-mmh261022-2-at-momentum-services-4481352848",
+"Dec 27"
+],
+[
+"ETL Tester (Datamart Testing)",
+"Expleo Group",
 "Chennai",
 80,
 "External",
 "",
 "L",
-"etl-tester-at-kumaran-systems-4498505054",
+"etl-tester-datamart-testing-at-expleo-group-4496114456",
 "Dec 26"
 ],
 [
-"Quality Assurance Analyst ( Selenium with Robot Frame work )",
-"Infor",
-"Hyderabad",
+"Software Test Engineer II",
+"Experity",
+"Greater Bengaluru Area",
 80,
 "External",
 "",
 "L",
-"quality-assurance-analyst-selenium-with-robot-frame-work-at-infor-4504261731",
-"Dec 25"
+"software-test-engineer-ii-at-experity-4455714772",
+"Dec 27"
 ],
 [
-"QA Engineer - Contract",
-"Plume",
-"Hyderabad",
+"Embedded Quality Assurance Engineer",
+"X-Rite",
+"Bengaluru East",
 80,
 "External",
 "",
 "L",
-"qa-engineer-contract-at-plume-4490714317",
-"Dec 26"
+"embedded-quality-assurance-engineer-at-x-rite-4483117586",
+"Dec 27"
 ],
 [
-"Test Engineer",
-"Movate Technologies",
+"Graduate Trainee  Civil/Structural Engineering (Rem",
+"dce Sundeep",
+"Pune",
+80,
+"Naukri Apply",
+"",
+"N",
+"graduate-trainee-civil-structural-engineering-rem-dce-sundeep-pune-0-to-3-years-271226003079",
+"Dec 27"
+],
+[
+"Graduate Engineer Trainee GET Civil",
+"Future Trends Constructions  Infrastructure Llp",
 "Hyderabad",
 80,
 "Naukri Apply",
 "",
 "N",
-"test-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226009166",
-"Dec 25"
+"graduate-engineer-trainee-get-civil-future-trends-constructions-infrastructure-llp-hyderabad-0-to-1-years-271226002549",
+"Dec 27"
 ],
 [
 "Data Analyst",
@@ -684,6 +596,28 @@
 "Dec 24"
 ],
 [
+"Business Analyst Officer (BAO)",
+"RPD High Tech Management",
+"Tiruchirappalli",
+79,
+"Naukri Apply",
+"₹2.16–2.4 LPA",
+"N",
+"business-analyst-officer-bao-rpd-high-tech-management-tiruchirappalli-0-to-2-years-261226006872",
+"Dec 26"
+],
+[
+"Business Analyst",
+"Infosys",
+"Bengaluru East",
+78,
+"External",
+"",
+"L",
+"business-analyst-at-infosys-4505297916",
+"Dec 27"
+],
+[
 "Business Analyst",
 "Rupeek",
 "Bengaluru",
@@ -693,6 +627,50 @@
 "F",
 "business-analyst-rupeek-bengaluru-bangalore-india-70422335",
 "Dec 24"
+],
+[
+"Civil Engineer",
+"DY Infra & Projects",
+"Chennai",
+77,
+"Naukri Apply",
+"₹2.4–3.6 LPA",
+"N",
+"civil-engineer-dy-infra-projects-chennai-0-to-5-years-261226007452",
+"Dec 26"
+],
+[
+"Walk-in || Electrical Site Engineer",
+"Vaishali Enterprises",
+"Thane",
+77,
+"Naukri Apply",
+"₹3–5 LPA",
+"N",
+"electrical-site-engineer-vaishali-enterprises-thane-0-to-5-years-261226006897",
+"Dec 26"
+],
+[
+"Quantity Surveyor - Civil",
+"Cynosure Corporate Solutions",
+"Tambaram",
+77,
+"Naukri Apply",
+"₹2.5–3.5 LPA",
+"N",
+"quantity-surveyor-civil-cynosure-corporate-solutions-tambaram-chennai-0-to-3-years-261226005086",
+"Dec 26"
+],
+[
+"Site Engineer - Civil",
+"Cynosure Corporate Solutions",
+"Tambaram",
+77,
+"Naukri Apply",
+"₹2–3 LPA",
+"N",
+"site-engineer-civil-cynosure-corporate-solutions-tambaram-chennai-0-to-3-years-261226005047",
+"Dec 26"
 ],
 [
 "Site Engineer (BE/Diploma/ITI) Job in Big Fire Protection Company",
@@ -728,158 +706,37 @@
 "Dec 26"
 ],
 [
-"Civil Engineer",
-"Localai Tv",
-"Ballari",
-77,
-"Naukri Apply",
-"₹2–2.25 LPA",
-"N",
-"civil-engineer-sri-lakshmi-narasimha-infrtaeck-ballari-0-to-3-years-251226011954",
-"Dec 25"
-],
-[
-"Site Engineer",
-"Trion Consultancy Services",
-"Chennai",
-77,
-"Naukri Apply",
-"₹2.5–3 LPA",
-"N",
-"site-engineer-trion-consultancy-services-chennai-0-to-2-years-251226011216",
-"Dec 25"
-],
-[
-"CAD Engineer - Civil / Mechanical",
-"Livewire - A Division Of Cadd Centre Training Services",
-"Salem",
-77,
-"Naukri Apply",
-"₹1.75–3.5 LPA",
-"N",
-"cad-engineer-civil-mechanical-livewire-a-division-of-cadd-centre-training-services-salem-0-to-2-years-251226011212",
-"Dec 25"
-],
-[
-"Site Engineer",
-"Sera Associates",
-"Thoothukudi",
-77,
-"Naukri Apply",
-"₹2.25–4 LPA",
-"N",
-"site-engineer-sera-associates-thoothukudi-0-to-5-years-251226009109",
-"Dec 25"
-],
-[
-"Site Engineer",
-"Shree Fulbai Constuction",
-"Ahmedabad",
-77,
-"Naukri Apply",
-"₹2.25–3.5 LPA",
-"N",
-"site-engineer-shree-fulbai-constuction-ahmedabad-0-to-3-years-251226008682",
-"Dec 25"
-],
-[
-"Site Engineer/Project Engineer",
-"Kalpana Glass Fibre",
-"Hyderabad",
-77,
-"Naukri Apply",
-"₹2.5–3.5 LPA",
-"N",
-"site-engineer-project-engineer-kalpana-glass-fibre-hyderabad-pune-bengaluru-0-to-3-years-251226007102",
-"Dec 25"
-],
-[
-"Project Engineer - Civil & Structural",
-"AtkinsRéalis",
-"Chennai",
+"Engineer - Plant Civil and Structural Eng",
+"GE Vernova",
+"Greater Vadodara Area",
 76,
 "External",
 "",
 "L",
-"project-engineer-civil-structural-at-atkinsr%C3%A9alis-4506365630",
+"engineer-plant-civil-and-structural-eng-at-ge-vernova-4489804316",
 "Dec 26"
 ],
 [
-"Engineer - Water & Waste Water ( Civil 3D)",
-"WSP in India",
-"Mumbai",
+"Structural Design Engineer",
+"SMEC (an SJ Group company)",
+"Gurugram",
 76,
 "External",
 "",
 "L",
-"engineer-water-waste-water-civil-3d-at-wsp-in-india-4488509446",
-"Dec 25"
-],
-[
-"Civil Engineer - T&D (Bengaluru)",
-"Burns & McDonnell India",
-"Bengaluru",
-76,
-"External",
-"",
-"L",
-"civil-engineer-t-d-bengaluru-at-burns-mcdonnell-india-4369102685",
-"Dec 25"
-],
-[
-"Civil Engineer (Bengaluru) - GFS",
-"Burns & McDonnell India",
-"Bengaluru",
-76,
-"External",
-"",
-"L",
-"civil-engineer-bengaluru-gfs-at-burns-mcdonnell-india-4481357691",
-"Dec 25"
-],
-[
-"Engineer - Roads - Local Government UK",
-"WSP in India",
-"Mumbai",
-76,
-"External",
-"",
-"L",
-"engineer-roads-local-government-uk-at-wsp-in-india-4495717107",
-"Dec 25"
+"structural-design-engineer-at-smec-an-sj-group-company-4482836816",
+"Dec 26"
 ],
 [
 "Civil Engineer Consultant",
-"ERM",
-"Bengaluru",
-76,
-"External",
-"",
-"L",
-"civil-engineer-consultant-at-erm-4504274328",
-"Dec 26"
-],
-[
-"Civil Engineer Managing Consultant",
 "ERM",
 "New Delhi",
 76,
 "External",
 "",
 "L",
-"civil-engineer-managing-consultant-at-erm-4504270470",
-"Dec 26"
-],
-[
-"Resident Engineer Tripura - Highway 20+ Years of experience",
-"Consulting Engineers Group UK Ltd",
-"Tripura",
-76,
-"External",
-"",
-"L",
-"resident-engineer-tripura-highway-20%2B-years-of-experience-at-consulting-engineers-group-uk-ltd-4506369458",
-"Dec 25"
+"civil-engineer-consultant-at-erm-4504721581",
+"Dec 27"
 ],
 [
 "HVAC Site Engineer with VRF",
@@ -890,29 +747,7 @@
 "",
 "N",
 "hvac-site-engineer-with-vrf-arial-engineering-hvac-india-hyderabad-0-to-4-years-241226022979",
-"Dec 25"
-],
-[
-"Civil Site Engineer - Immediate Joiner",
-"KTV Infrastructure",
-"Tiruchirappalli",
-76,
-"Naukri Apply",
-"",
-"N",
-"civil-site-engineer-immediate-joiner-ktv-infrastructure-tiruchirappalli-0-to-5-years-251226011865",
-"Dec 25"
-],
-[
-"Tender Executive, Civil Engineering & Infrastructure Consultancy",
-"Khadke Infratech Services",
-"Hyderabad",
-76,
-"Naukri Apply",
-"",
-"N",
-"tender-executive-civil-engineering-infrastructure-consultancy-khadke-infratech-services-hyderabad-pune-0-to-6-years-231026033601",
-"Dec 25"
+"Dec 26"
 ],
 [
 "Data Analyst",
